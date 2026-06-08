@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Rupesh Dubey — AI/ML Engineer, Data Scientist & Deep Learning Enthusiast pursuing B.Tech CS (AI & ML)." />
+  <meta name="keywords" content="Rupesh Dubey, AI, Machine Learning, Deep Learning, Data Science, Portfolio, Python" />
+  <meta name="author" content="Rupesh Dubey" />
+  <meta property="og:title" content="Rupesh Dubey — AI/ML Engineer" />
+  <meta property="og:description" content="Crafting intelligent solutions through Machine Learning & AI." />
+  <title>Rupesh Dubey — AI/ML Engineer</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  
+  <!-- Icons -->
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/devicons@1.8.0/css/devicons.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ========== PRELOADER ========== -->
+<div id="preloader">
+  <div class="preloader-inner">
+    <div class="pre-logo">R<span>.</span></div>
+    <div class="pre-bar"><div class="pre-fill"></div></div>
+    <div class="pre-text">Initializing AI Systems...</div>
+  </div>
+</div>
+
+<!-- ========== CURSOR ========== -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- ========== HEADER ========== -->
+<header id="header">
+  <div class="header-inner">
+    <a href="#home" class="nav-logo">R<span>upesh Dubey</span><em>.</em></a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home"        class="nav-link" data-section="home">Home</a>
+      <a href="#about"       class="nav-link" data-section="about">About</a>
+      <a href="#skills"      class="nav-link" data-section="skills">Skills</a>
+      <a href="#services"    class="nav-link" data-section="services">Services</a>
+      <a href="#portfolio"   class="nav-link" data-section="portfolio">Projects</a>
+      <a href="#github"      class="nav-link" data-section="github">GitHub</a>
+      <a href="#achievements" class="nav-link" data-section="achievements">Certs</a>
+      <a href="#contact"     class="nav-link" data-section="contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <i class="bx bx-sun" id="themeIcon"></i>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ========== HERO ========== -->
+<section id="home" class="hero">
+  <div class="hero-bg">
+    <canvas id="particleCanvas"></canvas>
+    <div class="hero-grid-overlay"></div>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-badge reveal-up" style="--d:0.1s">
+      <span class="badge-dot"></span>
+      <span>Open to Opportunities</span>
+    </div>
+
+    <h1 class="hero-name reveal-up" style="--d:0.2s">
+      Rupesh<br /><span class="name-accent">Dubey</span>
+    </h1>
+
+    <div class="hero-roles reveal-up" style="--d:0.35s">
+      <span class="role-prefix">I build</span>
+      <div class="roles-ticker" id="rolesTicker">
+        <span>Artificial Intelligence</span>
+        <span>Machine Learning Models</span>
+        <span>Deep Learning Systems</span>
+        <span>Data Analytics Pipelines</span>
+        <span>Generative AI Solutions</span>
+      </div>
+    </div>
+
+    <p class="hero-bio reveal-up" style="--d:0.5s">
+      B.Tech CS (AI&ML) student crafting intelligent systems that bring data to life.
+      From neural networks to full-stack ML apps — I turn complexity into clarity.
+    </p>
+
+    <div class="hero-contacts reveal-up" style="--d:0.6s">
+      <a href="mailto:rupeshdubey1079@gmail.com" class="hero-contact-item">
+        <i class="bx bx-envelope"></i>
+        <span>rupeshdubey1079@gmail.com</span>
+      </a>
+      <a href="https://github.com/rupeshdubey-ai1079" target="_blank" class="hero-contact-item">
+        <i class="bx bxl-github"></i>
+        <span>rupeshdubey-ai1079</span>
+      </a>
+    </div>
+
+    <div class="hero-ctas reveal-up" style="--d:0.7s">
+      <a href="image/cv.pdf" class="btn-primary" download>
+        <i class="bx bx-download"></i> Download CV
+      </a>
+      <a href="#contact" class="btn-outline">
+        <i class="bx bx-send"></i> Hire Me
+      </a>
+      <a href="#portfolio" class="btn-ghost">
+        <i class="bx bx-code-alt"></i> View Work
+      </a>
+    </div>
+
+    <div class="hero-socials reveal-up" style="--d:0.85s">
+      <a href="https://www.linkedin.com/in/rupesh-dubey" target="_blank" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+      <a href="https://github.com/rupeshdubey-ai1079" target="_blank" aria-label="GitHub"><i class="bx bxl-github"></i></a>
+      <a href="https://twitter.com/rupeshdubey" target="_blank" aria-label="Twitter"><i class="bx bxl-twitter"></i></a>
+      <a href="https://www.instagram.com/rupesh_dubey1079" target="_blank" aria-label="Instagram"><i class="bx bxl-instagram"></i></a>
+    </div>
+  </div>
+
+  <div class="hero-visual reveal-right" style="--d:0.4s">
+    <div class="profile-frame">
+      <div class="profile-ring ring1"></div>
+      <div class="profile-ring ring2"></div>
+      <div class="profile-ring ring3"></div>
+      <div class="profile-img-wrap">
+        <img src="image/0.png" alt="Rupesh Dubey" class="profile-img" />
+      </div>
+      <!-- Floating stat cards -->
+      <div class="float-card fc1">
+        <i class="bx bx-check-circle"></i>
+        <div><strong>40+</strong><small>Projects</small></div>
+      </div>
+      <div class="float-card fc2">
+        <i class="bx bx-trophy"></i>
+        <div><strong>6+</strong><small>Certificates</small></div>
+      </div>
+      <div class="float-card fc3">
+        <i class="bx bx-brain"></i>
+        <div><strong>97%</strong><small>Accuracy</small></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-indicator">
+    <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    <span>Scroll down</span>
+  </div>
+</section>
+
+<!-- ========== ABOUT ========== -->
+<section id="about" class="about section">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img-col reveal-left">
+        <div class="about-img-wrap">
+          <img src="image/0.png" alt="Rupesh Dubey — About" class="about-img" />
+          <div class="about-img-accent"></div>
+        </div>
+        <div class="about-stats-row">
+          <div class="astat"><span class="astat-num">6</span><span class="astat-label">Months<br>Experience</span></div>
+          <div class="astat"><span class="astat-num">15+</span><span class="astat-label">Projects<br>Completed</span></div>
+          <div class="astat"><span class="astat-num">10+</span><span class="astat-label">Happy<br>Clients</span></div>
+          <div class="astat"><span class="astat-num">1</span><span class="astat-label">Research<br>Paper</span></div>
+        </div>
+      </div>
+
+      <div class="about-text-col reveal-right">
+        <div class="section-tag">Let me introduce myself</div>
+        <h2 class="section-title">About <span>Me</span></h2>
+        <p class="about-lead">I'm <strong>Rupesh Dubey</strong>, a 20-year-old tech enthusiast who loves making machines think.</p>
+        <p>Currently pursuing B.Tech in <strong>Computer Science (AI & ML)</strong>. I'm deeply passionate about Python, neural networks, and building systems that actually solve real problems.</p>
+        <p>I blend creativity with technology — whether designing smart AI systems, building web applications, or uncovering patterns in data. My B.Tech thesis on <strong>Heart & Diabetes Disease Prediction using Explainable AI</strong> achieved <strong>97% accuracy</strong>.</p>
+        <p>Outside code? You'll find me exploring AI research papers, contributing to open source, or fine-tuning my next big idea.</p>
+
+        <div class="about-info-grid">
+          <div class="info-item"><span class="info-label">Name</span><span class="info-val">Rupesh Dubey</span></div>
+          <div class="info-item"><span class="info-label">Age</span><span class="info-val">20 Years</span></div>
+          <div class="info-item"><span class="info-label">Degree</span><span class="info-val">B.Tech CS (AI&ML)</span></div>
+          <div class="info-item"><span class="info-label">Email</span><span class="info-val">rupeshdubey1079@gmail.com</span></div>
+          <div class="info-item"><span class="info-label">Focus</span><span class="info-val">AI / ML / Deep Learning</span></div>
+          <div class="info-item"><span class="info-label">Status</span><span class="info-val available"><span class="pulse-dot"></span>Available</span></div>
+        </div>
+
+        <div class="about-ctas">
+          <a href="image/cv.pdf" class="btn-primary" download><i class="bx bx-download"></i> Download CV</a>
+          <a href="#contact" class="btn-outline"><i class="bx bx-phone"></i> Contact Me</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SKILLS ========== -->
+<section id="skills" class="skills section">
+  <div class="container">
+    <div class="section-head reveal-up">
+      <div class="section-tag">What I know</div>
+      <h2 class="section-title">Technical <span>Skills</span></h2>
+    </div>
+
+    <div class="skills-grid">
+      <!-- Technical Bars -->
+      <div class="skills-bars-col reveal-left">
+        <h3 class="skills-col-title">Technical Proficiency</h3>
+        <div class="skill-bars" id="skillBars">
+          <!-- JS renders these -->
+        </div>
+      </div>
+
+      <!-- Tech Stack Icons -->
+      <div class="skills-icons-col reveal-right">
+        <h3 class="skills-col-title">Tech Stack</h3>
+        <div class="tech-stack-grid" id="techStackGrid"></div>
+      </div>
+    </div>
+
+    <!-- Professional Skills Circles -->
+    <div class="pro-skills reveal-up">
+      <h3 class="skills-col-title" style="text-align:center;margin-bottom:2rem">Professional Skills</h3>
+      <div class="pro-skills-grid" id="proSkillsGrid"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SERVICES ========== -->
+<section id="services" class="services section">
+  <div class="container">
+    <div class="section-head reveal-up">
+      <div class="section-tag">What I offer</div>
+      <h2 class="section-title">My <span>Services</span></h2>
+    </div>
+    <div class="services-grid" id="servicesGrid"></div>
+  </div>
+</section>
+
+<!-- ========== PORTFOLIO ========== -->
+<section id="portfolio" class="portfolio section">
+  <div class="container">
+    <div class="section-head reveal-up">
+      <div class="section-tag">What I've built</div>
+      <h2 class="section-title">Latest <span>Projects</span></h2>
+    </div>
+
+    <div class="portfolio-filters reveal-up">
+      <button class="pf-btn active" data-filter="all">All</button>
+      <button class="pf-btn" data-filter="ml">Machine Learning</button>
+      <button class="pf-btn" data-filter="dl">Deep Learning</button>
+      <button class="pf-btn" data-filter="ds">Data Science</button>
+      <button class="pf-btn" data-filter="python">Python</button>
+      <button class="pf-btn" data-filter="java">Java</button>
+      <button class="pf-btn" data-filter="da">Data Analytics</button>
+      <button class="pf-btn" data-filter="c">C Projects</button>
+    </div>
+
+    <p class="project-count">Showing <span id="projectCount">40</span> projects</p>
+    <div class="projects-grid" id="projectsGrid"></div>
+  </div>
+</section>
+
+<!-- ========== GITHUB LIVE ========== -->
+<section id="github" class="github-section section">
+  <div class="container">
+    <div class="section-head reveal-up">
+      <div class="section-tag">Live from GitHub</div>
+      <h2 class="section-title">GitHub <span>Activity</span></h2>
+    </div>
+
+    <!-- Contribution Graph -->
+    <div class="gh-contrib-wrap reveal-up">
+      <div class="gh-contrib-header">
+        <i class="bx bxl-github"></i>
+        <span>Contribution Graph — rupeshdubey-ai1079</span>
+      </div>
+      <div class="gh-contrib-img">
+        <img
+          src="https://ghchart.rshah.org/08BDBA/rupeshdubey-ai1079"
+          alt="GitHub Contribution Graph"
+          class="contrib-chart"
+          onerror="this.parentElement.innerHTML='<p class=\'contrib-error\'>Contribution graph unavailable. <a href=\'https://github.com/rupeshdubey-ai1079\' target=\'_blank\'>View on GitHub →</a></p>'"
+        />
+      </div>
+    </div>
+
+    <!-- Live Stats -->
+    <div class="gh-live-stats reveal-up" id="ghLiveStats">
+      <div class="gh-stat-card"><div class="gh-stat-num" id="ghRepos">—</div><div class="gh-stat-label">Repositories</div></div>
+      <div class="gh-stat-card"><div class="gh-stat-num" id="ghStars">—</div><div class="gh-stat-label">Total Stars</div></div>
+      <div class="gh-stat-card"><div class="gh-stat-num" id="ghForks">—</div><div class="gh-stat-label">Total Forks</div></div>
+      <div class="gh-stat-card"><div class="gh-stat-num" id="ghFollowers">—</div><div class="gh-stat-label">Followers</div></div>
+    </div>
+
+    <!-- Language filter -->
+    <div class="gh-lang-filter reveal-up" id="ghLangFilter"></div>
+    <p class="project-count" id="ghCountBar"></p>
+
+    <!-- Repos grid -->
+    <div class="gh-repos-grid reveal-up" id="ghReposGrid">
+      <div class="gh-loading"><i class="bx bx-loader-circle bx-spin"></i> Fetching repositories...</div>
+    </div>
+
+    <div class="gh-view-all reveal-up">
+      <a href="https://github.com/rupeshdubey-ai1079" target="_blank" class="btn-outline">
+        <i class="bx bxl-github"></i> View All on GitHub
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== ACHIEVEMENTS ========== -->
+<section id="achievements" class="achievements section">
+  <div class="container">
+    <div class="section-head reveal-up">
+      <div class="section-tag">Academic & Professional Milestones</div>
+      <h2 class="section-title">Certificates <span>&amp; Research</span></h2>
+    </div>
+
+    <div class="ach-tabs reveal-up">
+      <button class="ach-tab active" data-tab="certificates"><i class="bx bxs-award"></i> Certificates</button>
+      <button class="ach-tab" data-tab="research"><i class="bx bx-book-open"></i> Research Paper</button>
+      <button class="ach-tab" data-tab="thesis"><i class="bx bx-file"></i> Thesis</button>
+    </div>
+
+    <!-- Certificates -->
+    <div class="ach-panel active" id="tab-certificates">
+      <div class="cert-grid reveal-up" id="certGrid"></div>
+    </div>
+
+    <!-- Research -->
+    <div class="ach-panel" id="tab-research">
+      <div class="research-card reveal-up">
+        <div class="research-num">01</div>
+        <div class="research-body">
+          <div class="research-tags">
+            <span class="rtag">Machine Learning</span>
+            <span class="rtag">Explainable AI (XAI)</span>
+            <span class="rtag">Healthcare</span>
+            <span class="rtag">2026</span>
+          </div>
+          <h3>Heart and Diabetes Disease Prediction Using Explainable AI (XAI)</h3>
+          <p>Developed an AI-powered healthcare prediction system using Random Forest, SHAP, and LIME to predict Heart Disease and Diabetes with high accuracy and transparency. Built a responsive Flask web application with real-time disease prediction, risk analysis, biomarker visualization, and XAI-based clinical insights.</p>
+          <div class="research-meta">
+            <span><i class="bx bx-user"></i> Rupesh Dubey</span>
+            <span><i class="bx bx-building"></i> B.Tech Final Year Project</span>
+            <span><i class="bx bx-calendar"></i> 2026</span>
+          </div>
+        </div>
+        <div class="research-actions">
+          <a href="image/IEEE_Research_Paper_with_Extra_References.pdf" class="cert-btn-view" target="_blank"><i class="bx bx-link-external"></i> Read</a>
+          <a href="image/IEEE_Research_Paper_with_Extra_References.pdf" class="cert-btn-dl" download><i class="bx bx-download"></i> PDF</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Thesis -->
+    <div class="ach-panel" id="tab-thesis">
+      <div class="thesis-card reveal-up">
+        <div class="thesis-badge">B.Tech Thesis — 2026</div>
+        <div class="thesis-icon"><i class="bx bx-book-heart"></i></div>
+        <h3>Heart and Diabetes Disease Prediction Using Explainable AI (XAI)</h3>
+        <p class="thesis-sub">Department of Computer Science (AI &amp; ML) | 2026</p>
+        <p class="thesis-desc">An AI-based healthcare project predicting cardiovascular disease and diabetes using Random Forest with SHAP and LIME for transparent clinical insights. Implemented using Flask with a responsive dashboard performing real-time risk assessment, biomarker analysis, confidence scoring, and XAI visualization. Heart Disease model: <strong>97% accuracy</strong>. Diabetes model: <strong>90% accuracy</strong>.</p>
+        <div class="thesis-stats">
+          <div class="tstat"><span>97%/90%</span><small>Accuracy</small></div>
+          <div class="tstat"><span>2</span><small>Disease Models</small></div>
+          <div class="tstat"><span>3+</span><small>XAI Techniques</small></div>
+          <div class="tstat"><span>Flask</span><small>Framework</small></div>
+        </div>
+        <div class="thesis-tech-tags">
+          <span>Python</span><span>Flask</span><span>Random Forest</span><span>SHAP</span><span>LIME</span><span>Scikit-Learn</span><span>Pandas</span>
+        </div>
+        <div class="thesis-actions">
+          <a href="https://github.com/rupeshdubey-ai1079" class="cert-btn-view" target="_blank"><i class="bx bxl-github"></i> GitHub</a>
+          <a href="image/fINAL THESIS OKK.pdf" class="cert-btn-dl" download><i class="bx bx-download"></i> Full Report</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== TIMELINE ========== -->
+<section id="timeline" class="timeline-section section">
+  <div class="container">
+    <div class="section-head reveal-up">
+      <div class="section-tag">My Journey</div>
+      <h2 class="section-title">Experience <span>&amp; Education</span></h2>
+    </div>
+    <div class="timeline reveal-up" id="timelineEl"></div>
+  </div>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section id="contact" class="contact section">
+  <div class="container">
+    <div class="section-head reveal-up">
+      <div class="section-tag">Get in touch</div>
+      <h2 class="section-title">Contact <span>Me</span></h2>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info reveal-left">
+        <p class="contact-intro">I'm currently <strong>open to new opportunities</strong>. Whether you have a project, internship, or just want to chat about AI — my inbox is always open.</p>
+        <div class="contact-items">
+          <a href="mailto:rupeshdubey1079@gmail.com" class="contact-item">
+            <div class="ci-icon"><i class="bx bx-envelope"></i></div>
+            <div><strong>Email</strong><span>rupeshdubey1079@gmail.com</span></div>
+          </a>
+          <a href="https://www.linkedin.com/in/rupesh-dubey-62b10b295/" target="_blank" class="contact-item">
+            <div class="ci-icon"><i class="bx bxl-linkedin"></i></div>
+            <div><strong>LinkedIn</strong><span>rupesh-dubey</span></div>
+          </a>
+          <a href="https://github.com/rupeshdubey-ai1079" target="_blank" class="contact-item">
+            <div class="ci-icon"><i class="bx bxl-github"></i></div>
+            <div><strong>GitHub</strong><span>rupeshdubey-ai1079</span></div>
+          </a>
+        </div>
+        <!-- Mini AI chatbot -->
+        <div class="mini-chat-box">
+          <div class="mini-chat-header"><i class="bx bx-bot"></i> Ask Rupesh's AI Assistant</div>
+          <div class="mini-chat-msgs" id="miniChatMsgs">
+            <div class="chat-msg bot">Hi! I'm Rupesh's AI assistant. Ask me anything about his skills, projects, or experience! 👋</div>
+          </div>
+          <div class="mini-chat-input-row">
+            <input type="text" id="miniChatInput" placeholder="Ask something..." />
+            <button id="miniChatSend"><i class="bx bx-send"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-col reveal-right">
+        <form id="contactForm" class="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Your Name</label>
+              <input type="text" id="fname" name="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="femail">Email Address</label>
+              <input type="email" id="femail" name="email" placeholder="john@example.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="fphone">Phone (optional)</label>
+            <input type="tel" id="fphone" name="phone" placeholder="+91 XXXXX XXXXX" />
+          </div>
+          <div class="form-group">
+            <label for="fsubject">Subject</label>
+            <input type="text" id="fsubject" name="subject" placeholder="Project Collaboration" />
+          </div>
+          <div class="form-group">
+            <label for="fmessage">Message</label>
+            <textarea id="fmessage" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary form-submit" id="formSubmitBtn">
+            <i class="bx bx-send"></i> <span>Send Message</span>
+          </button>
+          <div class="form-status" id="formStatus"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-logo">R<span>upesh</span> Dubey</div>
+    <p class="footer-copy">© 2025 Rupesh Dubey. All Rights Reserved. Built with ❤️ & AI.</p>
+    <div class="footer-socials">
+      <a href="https://www.linkedin.com/in/rupesh-dubey-62b10b295/" target="_blank" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+      <a href="https://github.com/rupeshdubey-ai1079" target="_blank" aria-label="GitHub"><i class="bx bxl-github"></i></a>
+      <a href="https://twitter.com/" target="_blank" aria-label="Twitter"><i class="bx bxl-twitter"></i></a>
+      <a href="https://www.instagram.com/rupesh.dubey" target="_blank" aria-label="Instagram"><i class="bx bxl-instagram"></i></a>
+    </div>
+    <a href="#home" class="back-to-top" aria-label="Back to top"><i class="bx bx-up-arrow-alt"></i></a>
+  </div>
+</footer>
+
+<!-- EmailJS -->
+<script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+<script>
+  (function(){ emailjs.init("53-KHPbYSLxG_uMvh"); })();
+</script>
+<script src="script.js"></script>
+</body>
+</html>
